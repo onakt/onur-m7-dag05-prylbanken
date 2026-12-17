@@ -37,7 +37,7 @@ export default function App() {
     hamtaPrylar(controller.signal).then(prylar => setHamtning({ status: "klar", prylar })).catch((err: unknown) => {
       if (err instanceof DOMException && err.name === "AbortError") return;
       const meddelande = err instanceof Error ? err.message : "Något gick fel";
-      setHamtning({ status: "fel", meddelande});
+      setHamtning({ status: "fel", meddelande });
     });
 
     return () => controller.abort();
@@ -53,13 +53,19 @@ export default function App() {
   }
 
   if (hamtning.status === "laddar") {
-    return <Layout antalFavoriter={favoriter.length}>
-      <Laddar />
-    </Layout>
+    return (
+      <Layout antalFavoriter={favoriter.length}>
+        <Laddar />
+      </Layout>
+    );
   }
 
   if (hamtning.status === "fel") {
-    return <Felmeddelande meddelande={hamtning.meddelande} onForsokIgen={forsokIgen} />;
+    return (
+      <Layout antalFavoriter={favoriter.length}>
+        <Felmeddelande meddelande={hamtning.meddelande} onForsokIgen={forsokIgen} />
+      </Layout>
+    );
   }
 
   // Nu vet vi att status är "klar"
