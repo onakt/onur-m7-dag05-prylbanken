@@ -10,8 +10,6 @@ type FelmeddelandeProps = {
 };
 
 export default function Felmeddelande({ meddelande, onForsokIgen }: FelmeddelandeProps) {
-  void meddelande;
-  void onForsokIgen;
   return (
     <div role="alert">
       <p>{meddelande}</p>
