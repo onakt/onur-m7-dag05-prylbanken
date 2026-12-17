@@ -1,0 +1,45 @@
+.kort {
+    background: white;
+    border-radius: 0.75rem;
+    padding: 1rem;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.bild {
+    height: 100px;
+    background: #e5e7eb;
+    border-radius: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.rubrik {
+    height: 20px;
+    width: 65%;
+    background: #e5e7eb;
+    border-radius: 4px;
+}
+
+.text {
+    height: 14px;
+    width: 85%;
+    background: #e5e7eb;
+    border-radius: 4px;
+}
+
+.pris {
+    height: 18px;
+    width: 45%;
+    background: #e5e7eb;
+    border-radius: 4px;
+    margin: 0.25rem 0;
+}
+
+.knapp {
+    height: 38px;
+    background: #e5e7eb;
+    border-radius: 0.5rem;
+    margin-top: 0.5rem;
+}

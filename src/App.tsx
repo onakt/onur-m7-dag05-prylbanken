@@ -23,6 +23,7 @@ import type { Hamtning, Filter as FilterTyp } from "./types.ts";
 import { hamtaPrylar } from "./api/prylar.ts";
 import Laddar from "./components/Laddar.tsx";
 import Felmeddelande from "./components/Felmeddelande.tsx";
+import SkelettLista from "./components/SkelettLista.tsx";
 
 export default function App() {
   const [favoriter, setFavoriter] = useState<number[]>([]);
@@ -56,6 +57,7 @@ export default function App() {
     return (
       <Layout antalFavoriter={favoriter.length}>
         <Laddar />
+        <SkelettLista />
       </Layout>
     );
   }
